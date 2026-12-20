@@ -1,4 +1,4 @@
-FROM ghcr.io/cloudnative-pg/postgresql:17.12-202612070809-system-bookworm@sha256:120ee288bfbcf8811217e30541af28f9433eb61b1e2840e9c01e9c2da5650427
+FROM ghcr.io/cloudnative-pg/postgresql:17.12-202612140810-system-bookworm@sha256:8ccbe253edf658d06d2e3c52f3a9921058d4a3c45a69f2ec5ca2aeab708761ae
 
 USER root
 
